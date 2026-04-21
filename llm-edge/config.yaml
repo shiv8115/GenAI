@@ -1,0 +1,13 @@
+experiment_name: llm_edge
+model:
+  name: "distilbert-base-uncased"
+  task: "text-classification"
+  quantization: "8bit"  # or "4bit" or "none"
+
+benchmark:
+  n_samples: 100
+  max_length: 128
+  batch_size: 1
+
+paths:
+  outputs_dir: "outputs"

@@ -1,0 +1,25 @@
+experiment_name: water_segmentation
+data:
+  image_dir: "data/images"
+  mask_dir: "data/masks"
+  train_split: 0.7
+  val_split: 0.2
+  image_size: 256
+
+model:
+  encoder: "resnet34"
+  encoder_weights: "imagenet"
+  num_classes: 1  # Binary segmentation
+  activation: "sigmoid"
+
+training:
+  batch_size: 8
+  epochs: 50
+  learning_rate: 1e-4
+  weight_decay: 1e-4
+  patience: 10
+
+paths:
+  data_dir: "data"
+  logs_dir: "logs"
+  outputs_dir: "outputs"

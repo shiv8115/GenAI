@@ -1,0 +1,13 @@
+experiment_name: gmm_2d
+data:
+  n_samples: 1000
+  n_clusters: 3
+  random_state: 42
+
+model:
+  n_components: 3
+  max_iter: 100
+  tol: 1e-3
+
+paths:
+  outputs_dir: "outputs"

@@ -1,0 +1,17 @@
+experiment_name: fashion_mnist
+data:
+  noise_factor: 0.5  # For denoising AE
+
+model:
+  latent_dim: 64
+  denoising: true
+
+training:
+  batch_size: 128
+  epochs: 50
+  learning_rate: 1e-3
+  weight_decay: 1e-5
+
+paths:
+  logs_dir: "logs"
+  outputs_dir: "outputs"

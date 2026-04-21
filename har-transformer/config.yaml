@@ -1,0 +1,27 @@
+experiment_name: har_transformer
+data:
+  window_size: 128
+  overlap: 64
+  train_split: 0.7
+  val_split: 0.2
+
+model:
+  input_dim: 3  # x, y, z
+  d_model: 64
+  nhead: 8
+  num_layers: 4
+  dim_feedforward: 256
+  num_classes: 6
+  dropout: 0.1
+
+training:
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.001
+  weight_decay: 1e-4
+  patience: 10
+
+paths:
+  data_dir: "data"
+  logs_dir: "logs"
+  outputs_dir: "outputs"
