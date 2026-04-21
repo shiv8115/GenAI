@@ -3,9 +3,11 @@
 ## Course Information
 - **Course**: Advanced Machine Learning / Generative AI
 - **Assignment**: Comprehensive Lab Series on Generative AI Techniques
-- **Student**: [Your Name]
+- **Submitted By**: Shivam Kumar Singh  
+- **Enrollment No.**: 25215012106  
+- **Department**: M.Tech AI (Part Time)  
 - **Date**: April 21, 2026
-- **Instructor**: [Faculty Name]
+- **Instructor**: Dr. Vijay Bhaskar Semwal
 
 ## Assignment Overview
 
@@ -502,9 +504,9 @@ This submission represents original work completed as part of the course require
 
 For questions or clarifications regarding this implementation:
 
-- **Student**: [Your Name]
-- **Email**: [your.email@institution.edu]
-- **Course**: [Course Code/Name]
+- **Student**: Shivam Kumar Singh
+- **Email**: 25215012106
+- **Course**: M.Tech AI (Part Time)
 - **Submission Date**: April 21, 2026
 
 ---
